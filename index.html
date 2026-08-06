@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Hunter | Kawa i Śniadania</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <header class="top-header">
+            <div class="logo">Coffee Hunter.</div>
+            <nav class="tabs">
+                <button class="tab active" data-target="start">Start</button>
+                <!-- Zmieniamy lekko nazwy zakładek, żeby lepiej pasowały do menu -->
+                <button class="tab" data-target="menu">Menu</button>
+                <button class="tab" data-target="kawa">Kawa & Napoje</button>
+                <button class="tab" data-target="info">Info</button>
+            </nav>
+        </header>
+
+        <main class="content-area">
+            
+            <!-- 1. ZAKŁADKA START (Bez zmian) -->
+            <section id="start" class="tab-content active-content fade-in">
+                <div class="start-banner">
+                    <h1>Aromatyczna kawa i śniadania pełne smaku.</h1>
+                    <p><strong>Witaj w Coffee Hunter we Wrocławiu! ☕</strong><br><br>
+        Jesteśmy czymś więcej niż tylko kawiarnią. Jesteśmy łowcami idealnego smaku. W naszym lokalu aromat ziaren z autorskiej palarni przeplata się z zapachem wyśmienitych, leniwych śniadań serwowanych na miejscu. Zrób sobie przerwę, wpadnij na poranną ucztę i odkryj miejsce z charakterem.</p>
+                </div>
+                
+                <div class="hero-image">
+                    <img src=zdjęcia/kawiarnia.jpg
+                </div>
+                
+                <button class="primary-btn" onclick="document.querySelector('[data-target=\'sniadania\']').click()">Zobacz co jemy</button>
+            </section>
+
+            <!-- 2. ZAKŁADKA ŚNIADANIA I JEDZENIE -->
+            <section id="menu" class="tab-content fade-in">
+                <h2 class="section-title">Menu Główne</h2>
+                
+                <!-- Kategoria Klasyki -->
+                <div class="menu-category">
+    <h3>Oferta Specjalna</h3>
+    <p class="promo-subtitle">Oferta dostępna do 30 sierpnia 2026</p>
+    
+    <!-- Tutaj dalej będą Twoje dania z oferty specjalnej (menu-item) -->
+                    
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h4>Golonka w miodzie</h4>
+                            <p>Golonka Stinco do Maiale (650g) pieczona w miodzie bez skóry na młodej kapuście, sos musztardowy, pieczywo.</p>
+                        </div>
+                        <div class="item-price">53 zł</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h4>Kartacze</h4>
+                            <p>Kartacze z mięsem wieprzowym, skwarki z cebulką, kapusta zasmażana, kwaśna śmietana, koperek</p>
+                        </div>
+                        <div class="item-price">39 zł</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h4>Buffalo Wings</h4>
+                            <p>Pieczone skrzydełka z kurczaka 8 sztuk, sos Frank's RedHot, sos ranczerski, seler naciowy, marchewka, kolendra.</p>
+                        </div>
+                        <div class="item-price">47 zł</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h4>Bowl</h4>
+                            <p>Wołowina/kurczak/haloummi, warzywa, frytki, krążki cebulowe, smoky cheese, Sriracha Mayo, sos 1000 wysp.</p>
+                        </div>
+                        <div class="item-price">42 zł</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h4>Chłodnik litewski</h4>
+                            <p>Maślanka, kefir, śmietana, botwinka, buraki tarte, ogórek zielony, rzodkiewka, szczypior koperek, jajko.</p>
+                        </div>
+                        <div class="item-price">19 zł</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h4>Leniwe</h4>
+                            <p>Leniwe (200g), owoce, sos owocowy, kwaśna śmietana, prażona bułka tarta, cukier z cynamonem.</p>
+                        </div>
+                        <div class="item-price">42 zł</div>
+                    </div>
+                </div>
+
+                <div class="menu-category">
+                    <h3>Śniadaniowe Klasyki</h3>
+                    
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h4>Śniadanie Angielskie</h4>
+                            <p>Fasola, kiełbaski, bekon, jajka sadzone, pieczywo, świeże warzywa.</p>
+                        </div>
+                        <div class="item-price">48 zł</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h4>Jajka po turecku</h4>
+                            <p>3 jajka poche, labneh, papryka na maśle, chilli, granat, mięta, kolendra.</p>
+                        </div>
+                        <div class="item-price">38 zł</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h4>Szakszuka</h4>
+                            <p>3 jajka poche, sos pomidorowy, feta, chorizo, pieczywo.</p>
+                        </div>
+                        <div class="item-price">38 zł</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h4>Pajda Norweska</h4>
+                            <p>Chleb rustykalny, łosoś wędzony, jajka poche, sos holenderski, guacamole.</p>
+                        </div>
+                        <div class="item-price">39 zł</div>
+                    </div>
+                </div>
+
+                <!-- Kategoria Muffiny & Tosty -->
+                <div class="menu-category">
+                    <h3>Muffin & Tosty Shokupan</h3>
+                    
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h4>Muffin z łososiem</h4>
+                            <p>English muffin, łosoś wędzony, 2 jaja poche, szpinak, sos holenderski.</p>
+                        </div>
+                        <div class="item-price">39 zł</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h4>Rostbef Drop</h4>
+                            <p>Brioszka, jajecznica, rostbef, sos serowy, jalapeño, szczypiorek.</p>
+                        </div>
+                        <div class="item-price">43 zł</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h4>Tosty Buffalo Twins</h4>
+                            <p>Shokupan, wołowina Bulgogi, ser Mimolette, szpinak, prażona cebulka.</p>
+                        </div>
+                        <div class="item-price">39 zł</div>
+                    </div>
+                </div>
+
+                <!-- Kategoria Na słodko -->
+                <div class="menu-category">
+                    <h3>Na Słodko</h3>
+                    
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h4>Syrniczki</h4>
+                            <p>3 puszyste placuszki twarogowe, kwaśna śmietana, konfitura owocowa.</p>
+                        </div>
+                        <div class="item-price">29 zł</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h4>Pancakes</h4>
+                            <p>4 sztuki, świeże owoce, konfitura owocowa, syrop klonowy.</p>
+                        </div>
+                        <div class="item-price">28 zł</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. ZAKŁADKA KAWA I NAPOJE -->
+            <section id="kawa" class="tab-content fade-in">
+                <h2 class="section-title">Kawa & Napoje</h2>
+                
+                <div class="menu-category">
+                    <h3>Klasyczna Kawa</h3>
+                    <p style="font-size: 0.85rem; color: gray; font-style: italic; margin-top: -15px; margin-bottom: 25px;">
+                        Idealna mieszanka ziaren z naszej palarni, Supreme Espresso gwarantuje pełnię smaku i aromatu. 
+                    </p>
+                    <div class="menu-item"><div class="item-details"><h4>Espresso / Doppio</h4></div><div class="item-price">9 / 14 zł</div></div>
+                    <div class="menu-item"><div class="item-details"><h4>Americano</h4></div><div class="item-price">11 / 14 zł</div></div>
+                    <div class="menu-item"><div class="item-details"><h4>Flat white</h4></div><div class="item-price">16 zł</div></div>
+                    <div class="menu-item"><div class="item-details"><h4>Cappuccino</h4></div><div class="item-price">15 / 18 zł</div></div>
+                    <div class="menu-item"><div class="item-details"><h4>Latte</h4></div><div class="item-price">18 zł</div></div>
+                </div>
+
+                <div class="menu-category">
+                    <h3>Alternatywy</h3>
+                    <p style="font-size: 0.85rem; color: gray; font-style: italic; margin-top: -15px; margin-bottom: 25px;">
+                        Zawsze świeże ziarna specialty. Zapytaj o wybór obsługi.
+                    </p>
+                    <div class="menu-item"><div class="item-details"><h4>Drip</h4></div><div class="item-price">18 zł</div></div>
+                    <div class="menu-item"><div class="item-details"><h4>Chemex</h4></div><div class="item-price">18 / 26 zł</div></div>
+                    <div class="menu-item"><div class="item-details"><h4>Przelew</h4></div><div class="item-price">16 zł</div></div>
+                    <div class="menu-item"><div class="item-details"><h4>Aeropress</h4></div><div class="item-price">18 zł</div></div>
+                </div>
+
+                <div class="menu-category">
+                    <h3>Matcha Cloud</h3>
+                    <div class="menu-item"><div class="item-details"><h4>Matcha Latte (Ciepła/Zimna)</h4></div><div class="item-price">22 zł</div></div>
+                    <div class="menu-item"><div class="item-details"><h4>Strawberry Matcha Cloud</h4></div><div class="item-price">26 zł</div></div>
+                    <div class="menu-item"><div class="item-details"><h4>Coconut Matcha Cloud</h4></div><div class="item-price">26 zł</div></div>
+                </div>
+            </section>
+
+            <!-- 4. ZAKŁADKA INFO -->
+            <section id="info" class="tab-content fade-in">
+                <h2 class="section-title">Kontakt oraz dojazd</h2>
+                
+                <div class="info-card">
+                    <h4>Godziny otwarcia</h4>
+                    <p>Poniedziałek - Piątek: 08:00 - 20:00<br>Sobota - Niedziela: 08:00 - 20:00</p>
+                </div>
+                
+                <div class="info-card">
+                    <h4>Adres</h4>
+                    <p>ul. Tęczowa 83X, Wrocław</p>
+                    
+                    <!-- Kontener na naszą mini-mapę -->
+                    <div class="map-container">
+                        <!-- Zaktualizowany kod iframe pobrany z Google Maps dla ulicy Tęczowej 83X -->
+                        <iframe 
+                            src="https://maps.google.com/maps?q=T%C4%99czowa%2083X,%20Wroc%C5%82aw&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                            width="100%" 
+                            height="200" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+
+                    <!-- Zaktualizowany przycisk otwierający aplikację nawigacji -->
+                    <a href="https://maps.google.com/?q=Tęczowa+83X,Wrocław" target="_blank" class="route-btn">
+                        Wyznacz trasę
+                    </a>
+                </div>
+                <div class="info-card">
+                    <h4>Telefon</h4>
+                    <p><a href="tel:+48123456789">Zadzwoń: + 48 123 456 789</a></p>
+                </div>
+                <div class="info-card">
+                    <h4>Media Społecznościowe</h4>
+                    <p>Facebook: <a href="https://www.facebook.com/profile.php?id=61556649869158"> @Coffee Hunter Tęczowa Wrocław</a></p>
+                    <p>Instagram:<a href="https://www.instagram.com/teczowa.hunter.wroclaw"> @teczowa.hunter.wroclaw</a></p>
+                    
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,262 @@
+/* --- ZMIENNE (Kolory inspirowane Coffee Hunter Sand) --- */
+:root {
+    --bg-page: #F5F2EB; /* Tło strony (Jasny piasek) */
+    --bg-app: #FAFAF7; /* Tło samej aplikacji (Śmietankowa biel) */
+    --text-dark: #2C2724; /* Główny tekst (Głębokie espresso) */
+    --text-muted: #84766F; /* Szary tekst poboczny */
+    --accent: #C27A4E; /* Akcent (Karmelowy/Ceglasty pomarańcz) */
+    --border: #E8E3D7; /* Delikatne linie odcięcia */
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-dark);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center; /* Wyśrodkowuje aplikację na komputerach */
+}
+
+/* Wąski, elegancki kontener aplikacji */
+.app-container {
+    background-color: var(--bg-app);
+    width: 100%;
+    max-width: 600px;
+    min-height: 100vh;
+    padding: 30px 40px;
+    box-sizing: border-box;
+    box-shadow: 0 0 40px rgba(44, 39, 36, 0.05); /* Bardzo delikatny cień na zewnątrz */
+}
+
+/* --- NAGŁÓWEK I LOGO --- */
+.top-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Wyśrodkowane jak w nowoczesnych kawiarniach */
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 30px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+}
+
+/* --- ZAKŁADKI (TABS) --- */
+.tabs {
+    display: flex;
+    gap: 8px;
+    background-color: var(--bg-page); /* Piaskowe tło za zakładkami */
+    padding: 4px;
+    border-radius: 30px; /* Pigułkowy kształt paska nawigacji */
+}
+
+.tab {
+    background: transparent;
+    border: none;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    padding: 10px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tab:hover {
+    color: var(--text-dark);
+}
+
+/* Aktywna zakładka wyróżnia się białym tłem i malutkim cieniem */
+.tab.active {
+    background-color: var(--bg-app);
+    color: var(--text-dark);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+/* --- UKRYWANIE TREŚCI --- */
+.tab-content { display: none; }
+.tab-content.active-content { display: block; }
+
+/* --- STRONA STARTOWA --- */
+.start-banner {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.start-banner h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    margin: 0 0 10px 0;
+    color: var(--text-dark);
+}
+
+.start-banner p {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.hero-image {
+    width: 100%;
+    height: 350px;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Zdjęcie się nie spłaszczy */
+}
+
+.primary-btn {
+    width: 100%;
+    background-color: var(--text-dark);
+    color: var(--bg-app);
+    border: none;
+    padding: 18px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.primary-btn:hover { background-color: var(--accent); }
+
+/* --- MENU KLASYCZNE --- */
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    margin-top: 0;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.menu-category {
+    margin-bottom: 45px;
+}
+
+.menu-category h3 {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--accent);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+/* Flexbox sprawia, że cena jest zawsze idealnie po prawej stronie! */
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 25px;
+}
+
+.item-details h4 {
+    margin: 0 0 5px 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.item-details p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    max-width: 250px;
+    line-height: 1.5;
+}
+
+.item-price {
+    font-weight: 600;
+    font-size: 1.15rem;
+    color: var(--text-dark);
+    white-space: nowrap; /* Cena się nie połamie na dwie linijki */
+    margin-left: 20px;
+}
+
+/* --- KARTY INFO --- */
+.info-card {
+    background-color: var(--bg-page);
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.info-card h4 {
+    margin: 0 0 10px 0;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.9rem;
+}
+
+.info-card p {
+    margin: 0;
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* --- ANIMACJA POJAWIANIA SIĘ --- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in { animation: fadeIn 0.4s ease-out; }
+
+/* Dopasowanie na bardzo małe ekrany telefonów */
+@media (max-width: 500px) {
+    .app-container { padding: 20px; }
+    .start-banner h1 { font-size: 2.8rem; }
+    .tabs { width: 100%; justify-content: center; }
+}
+/* --- STYLIZACJA MAPY I PRZYCISKU NAWIGACJI --- */
+.map-container {
+    margin-top: 20px;
+    border-radius: 12px; /* Zaokrąglamy rogi mapy! */
+    overflow: hidden; /* Ukrywa kanciaste rogi samej mapy Google */
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 10px rgba(44, 39, 36, 0.05);
+}
+
+.map-container iframe {
+    display: block; /* Usuwa niepotrzebne odstępy pod mapą */
+}
+
+/* Wygląd przycisku "Wyznacz trasę" */
+.route-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: var(--text-dark); /* Kolor espresso */
+    color: var(--bg-app); /* Śmietankowy tekst */
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.route-btn:hover {
+    background-color: var(--accent); /* Zmienia kolor na karmelowy po najechaniu */
+    transform: translateY(-2px); /* Lekko się unosi */
+}
+/* --- MAŁY DOPISEK POD KATEGORIĄ MENU --- */
+.promo-subtitle {
+    font-size: 0.85rem; /* Zmniejsza czcionkę */
+    color: var(--text-muted); /* Zgaszony, kawowy kolor */
+    margin-top: -15px; /* Podciąga tekst wyżej, bliżej nagłówka <h3> */
+    margin-bottom: 25px; /* Robi odstęp od dań poniżej */
+    font-style: italic; /* Opcjonalnie: pochyla tekst, co wygląda bardzo elegancko */
+}
